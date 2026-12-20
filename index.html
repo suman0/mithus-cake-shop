@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mithu's Cake Shop — 100% Pure Vegetarian Cakes</title>
+  <meta name="description" content="Mithu's Cake Shop: Made with Love, Baked with Happiness. Fresh handcrafted 100% vegetarian egg-free cakes, custom celebration cakes, and easy WhatsApp ordering." />
+  <meta name="keywords" content="Mithu's Cake Shop, 100% veg cakes, pure vegetarian cakes, eggless cakes, custom birthday cakes, home bakery, WhatsApp cake order" />
+  <meta name="theme-color" content="#E86F92" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mithu's Cake Shop — Made with Love, Baked with Happiness." />
+  <meta property="og:description" content="Freshly baked 100% pure vegetarian cakes crafted daily. Explore our menu and order effortlessly via WhatsApp." />
+  <meta property="og:image" content="assets/images/hero-banner-1.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json" id="bakery-schema">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Mithu's Cake Shop",
+      "description": "Made with Love, Baked with Happiness. 100% pure vegetarian egg-free cakes baked fresh to order.",
+      "image": "assets/images/hero-banner-1.jpg",
+      "servesCuisine": "Pure Vegetarian Bakery & Cakes",
+      "priceRange": "₹₹"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#cakes">Skip to cakes menu</a>
+
+  <!-- Top Purity Announcement Strip -->
+  <div class="announcement-bar" role="region" aria-label="Shop highlight">
+    <span class="veg-symbol veg-symbol--sm" aria-hidden="true"><span></span></span>
+    <span><strong id="announce-text">100% VEG – PURE VEGETARIAN CAKES</strong> &nbsp;•&nbsp; Baked fresh to order • Order on WhatsApp</span>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Mithu's Cake Shop Home">
+        <img id="shop-logo" src="assets/images/logo-mithu.svg" alt="Mithu's Cake Shop logo" class="brand__logo" width="48" height="48" />
+        <div class="brand__text">
+          <span class="brand__name" id="header-shop-name">Mithu's Cake Shop</span>
+          <span class="brand__sub">100% Pure Vegetarian</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#cakes" class="nav-link">Our Cakes</a>
+        <a href="#veg-promise" class="nav-link">100% Veg</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" id="header-whatsapp-btn" class="btn btn--whatsapp btn--sm" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 13.99c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.25-4.81-4.18-4.96-4.38-.15-.19-1.19-1.58-1.19-3.01 0-1.43.75-2.14 1.02-2.43.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.29.39-.24.66-.14.27.1 1.72.81 2.02.96.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+          <span class="btn-label">Order Now</span>
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#home" class="mobile-nav__link">Home</a>
+      <a href="#cakes" class="mobile-nav__link">Our Cakes</a>
+      <a href="#veg-promise" class="mobile-nav__link">100% Pure Veg Promise</a>
+      <a href="#about" class="mobile-nav__link">About Us</a>
+      <a href="#contact" class="mobile-nav__link">Contact</a>
+      <div class="mobile-nav__footer">
+        <a href="admin.html" class="mobile-nav__admin">Admin Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero Banner Section -->
+    <section class="hero" aria-label="Featured cakes banner">
+      <div class="hero-slides" id="hero-slides">
+        <div class="hero-slide is-active" style="background-image: url('assets/images/hero-banner-1.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('assets/images/hero-banner-2.jpg');"></div>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-card reveal is-visible">
+          <div class="hero-badges">
+            <span class="eyebrow" id="hero-eyebrow">Handcrafted Fresh Daily</span>
+            <span class="pill-veg">
+              <span class="veg-symbol veg-symbol--sm" aria-hidden="true"><span></span></span>
+              100% Veg
+            </span>
+          </div>
+
+          <h1 class="hero-title" id="hero-shop-name">Mithu's Cake Shop</h1>
+          <p class="hero-tagline" id="hero-tagline">Made with Love, Baked with Happiness.</p>
+          <p class="hero-subtitle" id="hero-subtitle">
+            Artisan 100% vegetarian cakes crafted with velvety cream, real fruits, rich Belgian cocoa, and timeless homemade warmth.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#cakes" class="btn btn--primary btn--lg">Explore Our Cakes</a>
+            <a href="#contact" id="hero-whatsapp-btn" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 13.99c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.25-4.81-4.18-4.96-4.38-.15-.19-1.19-1.58-1.19-3.01 0-1.43.75-2.14 1.02-2.43.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.29.39-.24.66-.14.27.1 1.72.81 2.02.96.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+              Order on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls (shown when 2+ banners exist) -->
+      <div class="hero-dots" id="hero-dots" aria-label="Banner slides"></div>
+    </section>
+
+    <!-- Prominent 100% VEG Highlight Banner -->
+    <section class="veg-section" id="veg-promise" aria-labelledby="veg-heading">
+      <div class="container">
+        <div class="veg-card reveal">
+          <div class="veg-card__bg" aria-hidden="true"></div>
+          <div class="veg-card__badge-wrap">
+            <div class="veg-seal">
+              <div class="veg-symbol veg-symbol--lg" aria-hidden="true"><span></span></div>
+              <span class="veg-seal__label">PURE VEG</span>
+            </div>
+          </div>
+
+          <div class="veg-card__content">
+            <p class="veg-card__kicker">Our Sacred Kitchen Promise</p>
+            <h2 id="veg-heading" class="veg-card__title">100% VEG – PURE VEGETARIAN CAKES</h2>
+            <p class="veg-card__subtitle" id="veg-subtitle">
+              Every single sponge, frosting, mousse, and decoration in our kitchen is crafted completely egg-free and 100% vegetarian — so everyone at your table can celebrate freely.
+            </p>
+            <div class="veg-pills">
+              <span class="veg-pill">Zero Eggs Used</span>
+              <span class="veg-pill">Fresh Daily Baking</span>
+              <span class="veg-pill">Family-Safe Ingredients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Cakes / Product Showcase -->
+    <section class="section cakes-section" id="cakes" aria-labelledby="cakes-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Our Sweet Menu</span>
+          <h2 id="cakes-heading" class="section-title">Featured Vegetarian Cakes</h2>
+          <p class="section-subtitle">
+            Browse our handcrafted favorites below and tap <strong>Order on WhatsApp</strong> for instant ordering — no account or checkout needed.
+          </p>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div class="filter-bar reveal" id="category-filters" role="tablist" aria-label="Filter cakes by category">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-grid" aria-live="polite">
+          <!-- Skeleton loaders shown briefly while fetching -->
+          <div class="product-skeleton"></div>
+          <div class="product-skeleton"></div>
+          <div class="product-skeleton"></div>
+          <div class="product-skeleton"></div>
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="products-empty" hidden>
+          <p>No cakes found in this category right now. Message us on WhatsApp for custom cake requests!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-frame">
+            <img id="about-image" src="assets/images/hero-banner-2.jpg" alt="Freshly baked pastel cupcakes and cakes from Mithu's Cake Shop" loading="lazy" />
+          </div>
+          <div class="about-floating-card">
+            <span class="veg-symbol veg-symbol--sm" aria-hidden="true"><span></span></span>
+            <div>
+              <strong>100% Vegetarian</strong>
+              <span>Egg-free bakery kitchen</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">About Us</span>
+          <h2 id="about-heading" class="section-title section-title--left">Baked From the Heart, Crafted for Your Moments</h2>
+          <p class="about-text" id="about-text">
+            Welcome to Mithu's Cake Shop — a boutique home bakery born out of a deep passion for delicate flavors and heartfelt celebrations. Every cake is baked fresh to order using pure dairy cream, rich cocoa, seasonal fruits, and zero eggs or artificial shortcuts.
+          </p>
+
+          <div class="highlights-grid" id="about-highlights">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & WhatsApp Order CTA Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 id="contact-heading" class="section-title section-title--left">Let’s Bake Something Special</h2>
+            <p class="contact-lead">
+              Have a birthday, anniversary, or surprise celebration coming up? Send us a quick message on WhatsApp to reserve your cake or customize your dream design.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Phone / WhatsApp</span>
+                  <a id="contact-phone" href="tel:+919876543210">+91 98765 43210</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a id="contact-email" href="mailto:hello@mithuscakeshop.com">hello@mithuscakeshop.com</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Visit Us</span>
+                  <span id="contact-address">12 Rose Garden Lane, Near City Park, India</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Opening Hours</span>
+                  <span id="contact-hours">Daily: 9:00 AM – 9:00 PM</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-cta-box">
+            <div class="contact-cta-box__inner">
+              <span class="pill-veg pill-veg--light">
+                <span class="veg-symbol veg-symbol--sm" aria-hidden="true"><span></span></span>
+                100% Pure Veg Kitchen
+              </span>
+              <h3>Order in One Tap</h3>
+              <p>Chat directly with our baker on WhatsApp for today’s menu, custom themes, weights, and quick pickup or delivery.</p>
+              <a id="contact-whatsapp-btn" href="#" class="btn btn--whatsapp btn--lg btn--full" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 13.99c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.25-4.81-4.18-4.96-4.38-.15-.19-1.19-1.58-1.19-3.01 0-1.43.75-2.14 1.02-2.43.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.29.39-.24.66-.14.27.1 1.72.81 2.02.96.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+                Chat on WhatsApp
+              </a>
+              <span class="contact-cta-box__hint">Friendly response during bakery hours</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple Elegant Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img id="footer-logo" src="assets/images/logo-mithu.svg" alt="Mithu's Cake Shop" class="footer-logo" width="44" height="44" />
+        <div>
+          <p class="footer-name" id="footer-shop-name">Mithu's Cake Shop</p>
+          <p class="footer-tagline" id="footer-tagline">Made with Love, Baked with Happiness.</p>
+        </div>
+      </div>
+
+      <div class="footer-links" aria-label="Quick links">
+        <a href="#home">Home</a>
+        <a href="#cakes">Our Cakes</a>
+        <a href="#veg-promise">100% Veg</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html" class="footer-admin-link">Admin</a>
+      </div>
+
+      <div class="social-links" id="social-links" aria-label="Social media">
+        <a id="social-instagram" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a id="social-facebook" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a id="social-youtube" href="https://youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p id="footer-copy">© 2026 Mithu's Cake Shop. All rights reserved.</p>
+      <p id="footer-note">Baked fresh with love for every sweet celebration.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a id="floating-whatsapp" href="#" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Order on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 13.99c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.25-4.81-4.18-4.96-4.38-.15-.19-1.19-1.58-1.19-3.01 0-1.43.75-2.14 1.02-2.43.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.29.39-.24.66-.14.27.1 1.72.81 2.02.96.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+    <span class="whatsapp-fab__label">WhatsApp Us</span>
+  </a>
+
+  <!-- Product Detail Lightbox Modal -->
+  <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel modal__panel--product">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close cake details">&times;</button>
+      <div class="modal-product__grid">
+        <div class="modal-product__media">
+          <img id="modal-product-image" src="" alt="" />
+          <span class="product-veg-tag">
+            <span class="veg-symbol veg-symbol--sm" aria-hidden="true"><span></span></span>
+            100% Veg
+          </span>
+        </div>
+        <div class="modal-product__body">
+          <span class="modal-product__cat" id="modal-product-category">Signature Cakes</span>
+          <h3 id="modal-product-title" class="modal-product__title"></h3>
+          <div class="modal-product__price-row">
+            <span class="modal-product__price" id="modal-product-price"></span>
+            <span class="modal-product__unit" id="modal-product-unit"></span>
+          </div>
+          <p class="modal-product__desc" id="modal-product-desc"></p>
+          <p class="modal-product__note">Baked fresh to order • 100% egg-free &amp; pure vegetarian</p>
+          <a id="modal-whatsapp-btn" href="#" class="btn btn--whatsapp btn--lg btn--full" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.78 13.99c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.25-4.81-4.18-4.96-4.38-.15-.19-1.19-1.58-1.19-3.01 0-1.43.75-2.14 1.02-2.43.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.29.39-.24.66-.14.27.1 1.72.81 2.02.96.29.15.49.22.56.34.07.12.07.7-.17 1.38Z"/></svg>
+            Order This Cake on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

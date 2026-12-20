@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Mithu's Cake Shop emblem">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F2"/>
+      <stop offset="100%" stop-color="#FCE8EF"/>
+    </linearGradient>
+    <linearGradient id="frostGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7A1BA"/>
+      <stop offset="100%" stop-color="#E4658B"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8A76B"/>
+      <stop offset="100%" stop-color="#B98349"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer badge circle -->
+  <circle cx="60" cy="60" r="56" fill="url(#bgGrad)" stroke="#E4658B" stroke-width="1.8" stroke-opacity="0.45"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="2.5 3.5" stroke-opacity="0.75"/>
+
+  <!-- Delicate side leaf flourishes -->
+  <g fill="none" stroke="#E4658B" stroke-width="1.5" stroke-linecap="round" opacity="0.7">
+    <path d="M23 76 C19 64, 21 50, 30 39"/>
+    <path d="M97 76 C101 64, 99 50, 90 39"/>
+  </g>
+  <g fill="#F094B0" opacity="0.75">
+    <ellipse cx="22" cy="62" rx="3.2" ry="1.8" transform="rotate(-35 22 62)"/>
+    <ellipse cx="24" cy="50" rx="3" ry="1.7" transform="rotate(-15 24 50)"/>
+    <ellipse cx="98" cy="62" rx="3.2" ry="1.8" transform="rotate(35 98 62)"/>
+    <ellipse cx="96" cy="50" rx="3" ry="1.7" transform="rotate(15 96 50)"/>
+  </g>
+
+  <!-- Cake stand pedestal -->
+  <ellipse cx="60" cy="87" rx="22" ry="3.2" fill="url(#goldGrad)" opacity="0.9"/>
+  <rect x="57" y="79" width="6" height="8" rx="1.5" fill="url(#goldGrad)"/>
+  <rect x="33" y="76" width="54" height="4.5" rx="2.25" fill="#FFFFFF" stroke="#D8A76B" stroke-width="1.2"/>
+
+  <!-- Bottom cake tier -->
+  <rect x="37" y="61" width="46" height="15.5" rx="3" fill="#FFFDFB" stroke="#E4658B" stroke-width="1.5"/>
+  <!-- Bottom frosting drips -->
+  <path d="M37 64 Q41 69 45 64 Q49 70 53 64 Q57 68 61 64 Q65 70 69 64 Q73 68 77 64 Q80 68 83 64 L83 62 Q83 60 80 60 L40 60 Q37 60 37 62 Z" fill="url(#frostGrad)"/>
+
+  <!-- Top cake tier -->
+  <rect x="45" y="46" width="30" height="15" rx="2.8" fill="#FFFDFB" stroke="#E4658B" stroke-width="1.5"/>
+  <path d="M45 49 Q49 54 53 49 Q57 54 61 49 Q65 54 69 49 Q72 53 75 49 L75 47 Q75 45 72 45 L48 45 Q45 45 45 47 Z" fill="#F4B2C5"/>
+
+  <!-- Tiny heart / cherry topper -->
+  <path d="M60 44 C60 44 52 38.5 52 33.5 C52 30.2 54.6 28 57.3 28 C58.9 28 59.8 29 60 29.8 C60.2 29 61.1 28 62.7 28 C65.4 28 68 30.2 68 33.5 C68 38.5 60 44 60 44 Z" fill="#D45279"/>
+  <!-- Subtle pearl accents -->
+  <circle cx="48" cy="70" r="1.4" fill="#D8A76B"/>
+  <circle cx="60" cy="71" r="1.4" fill="#D8A76B"/>
+  <circle cx="72" cy="70" r="1.4" fill="#D8A76B"/>
+  <circle cx="52" cy="56" r="1.1" fill="#E4658B" opacity="0.65"/>
+  <circle cx="68" cy="56" r="1.1" fill="#E4658B" opacity="0.65"/>
+</svg>

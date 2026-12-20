@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://suman0.github.io/mithus-cake-shop/sitemap.xml
